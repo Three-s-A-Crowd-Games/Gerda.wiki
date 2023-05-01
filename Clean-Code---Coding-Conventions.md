@@ -2,7 +2,6 @@
 
 Thing | Case
 ----- | ----
-Functions | snake_case
 Function | snake_case   
 Property | snake_case   
 Node | PascalCase   
