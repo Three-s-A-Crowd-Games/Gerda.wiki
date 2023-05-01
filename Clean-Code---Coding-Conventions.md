@@ -3,7 +3,8 @@
 Thing | Case
 ----- | ----
 Function | snake_case   
-Property | snake_case   
+Property | snake_case  
+Constant | CAPS  
 Node | PascalCase   
 File | camelCase
 
