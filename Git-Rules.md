@@ -7,4 +7,5 @@
 
 # Pull-Requests
 - When merging a sub-feature-branch you add the responsible developer as the reviewer
+  - Use Squash and Merge for that
 - When merging a feature-branch into the develop-branch you add another developer as a reviewer
