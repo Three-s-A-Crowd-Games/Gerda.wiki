@@ -6,7 +6,7 @@ Function | snake_case
 Property | snake_case  
 Constant | CAPS  
 Node | PascalCase   
-File | camelCase
+File | PascalCase   
 
 # Clean Code
 
