@@ -7,3 +7,4 @@
 | 4 | Player Attack Layer |
 | 5 | Enemy Attack Layer |
 | 6 | Block Layer |
+| 7 | Item Layer |
