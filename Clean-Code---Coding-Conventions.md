@@ -7,6 +7,7 @@ Property | snake_case
 Constant | CAPS  
 Node | PascalCase   
 File | PascalCase   
+Folder | snake_case (also singular)
 
 # Clean Code
 
